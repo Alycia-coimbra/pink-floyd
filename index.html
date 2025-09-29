@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Artístico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/icone.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+     <audio id="backgroundMusic" loop>
+        <source src="audio/musica.mp3" type="audio/mp3">
+        Seu navegador não suporta este tipo de audio.
+    </audio>
+    <button id="musicControl" class="btn music-btn">Pausar música</button>
+
+    <!-- Cabeçalho com Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="https://www.pinkfloyd.com/" class="logo">Pink<span>Floyd</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre a banda</a></li>
+                    <li><a href="#projects">Albuns</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Conheça mais sobre pink floyd</h1>
+            <p>⁠Você é jovem, a vida é longa
+E há tempo para desperdiçar
+Até que um dia você descobre
+Que dez anos ficaram para trás</p>
+            <a href="#projects" class="btn">Ver Albuns</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pink Floyd</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="img/cantores.jpg" alt="Foto do Artista">
+                </div>
+                <div class="about-text">
+                    <h3>História banda</h3>
+                    <p>A banda se formou em Londres com os estudantes Roger Waters, Nick Mason, Richard Wright e Syd Barrett, que se conheciam no ambiente acadêmico.</p>
+                    <p>O Pink Floyd se tornou um dos maiores expoentes do rock psicodélico e progressivo, usando improvisações extensas e efeitos sonoros como base</p>
+                    <p>Os anos 70 foram marcados pela popularização dos álbuns conceituais, com obras como The Dark Side of the Moon que alçaram a banda ao estrelato mundial. </p>
+                    <p>Com a morte de Richard Wright em 2008 e o lançamento de The Endless River em 2014, considerado uma despedida final da banda, a discografia do Pink Floyd foi concluída. </p>
+                    <p>O Pink Floyd é reconhecido por sua originalidade, inovação e por ter influenciado diversos artistas e gêneros musicais, mantendo sua relevância cultural ao longo do tempo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>6 Álbuns da banda</h2>
+            </div>
+            <div class="gallery">
+                <!-- Projeto 1 -->
+                <div class="gallery-item">
+                    <img src="https://i.redd.it/8uwcrmqbkca81.jpg" alt="primeiro album" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Álbum The Piper At The Gates Of Dawn (1967)</h3>
+                        <p>Único sob o comando de Barrett, é considerado um clássico não apenas da banda. Na verdade, se trata de um disco fundamental na história do rock. A psicodelia se mistura a um lado musical mais lúdico.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="gallery-item">
+                    <img src="https://i.redd.it/ggkv28zocvn51.jpg" alt="Meddle" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Meddle (1971)</h3>
+                        <p>Depois de quase 3 anos, a voz do Pink Floyd começou a se reencontrar. Echoes é o grande destaque do disco, e uma das mais marcantes da banda.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3 -->
+                <div class="gallery-item">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.LnCF9RmxDcyLLrzo7rMx8QHaFS?pid=Api&P=0&h=180"  alt="The Dark Side of The Moon" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>The Dark Side of The Moon (1973)</h3>
+                        <p>Ícone, esse é um dos álbuns lançados pelo Pink Floyd que reina até hoje. Contando com um conceito bem definido, foi praticamente o ponto de partida de Roger Waters como líder. No entanto, muitas composições de Gilmour e Wright também são destaques.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 4 -->
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrS27x7B5zfm5BvkNOtmt4udh7X7kvBYPmsA&s" alt="Wish You Were Here" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Wish You Were Here (1975)</h3>
+                        <p>Contando com reflexões sobre Syd Barrett, tem títulos muito marcantes. Shine on Your Crazy Diamond e a faixa que dá nome ao disco são hits até hoje. Representa também um momento em que os integrantes ainda conviviam razoavelmente bem.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 5 -->
+                <div class="gallery-item">
+                    <img src="https://rollingstone.com.br/wp-content/uploads/pink_floyd_the_wall_reprod.jpg" alt="The Wall" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>The Wall (1979)</h3>
+                        <p>Um dos álbuns lançados pelo Pink Floyd que mais vendeu,e que mais divide opiniões. Enquanto a crítica considera que foi megalomaníaco a parte de Waters, é recheado de clássicos.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 6 -->
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJafRvep6Ba6F9V4artR8ciJHCkFBhbo1ELQ&s" alt="The Final Cut" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>The Final Cut (1983)</h3>
+                        <p>Em clima de despedida, marca o fim da era Roger Waters na banda. Não tem Richard Wright, que havia sido expulso do grupo na época.</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/b/b6/Pink_Floyd_The_Division_Bell_1994.jpg" alt="The Division Bell" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>The Division Bell (1994)</h3>
+                        <p>Demorou quase 7 anos, mas um novo disco foi lançado. Wright estava de volta, e é um dos álbuns lançados pelo Pink Floyd sem Waters que é mais elogiado. Conta tanto com composições de Gilmour quanto de muitos convidados.</p>
+                    </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://static.dw.com/image/18039961_605.webp" alt="The Endless River" class="gallery-img">
+                <div class="gallery-overlay">
+                    <h3>The Endless River (2014)</h3>
+                    <p>Não é uma despedida 100% oficial, mas é considerado o fim a banda. Na época, havia esperanças de um revival com a formação original. Entretanto, com a morte de Nick Mason e os conflitos ainda vigentes entre Gilmour e Waters, provavelmente sacramentou que o grupo não vai retornar.</p>
+                </div>
+                </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p><i class="fas fa-envelope"></i> alyciacoimbra4@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +55 (51) 99018-2501</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Porto Alegre, Brasil</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/login"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                        <a href="https://br.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nome</label>
+                            <input type="text" id="name" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Envie um comentário</label>
+                            <textarea id="message" placeholder="Como posso ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 - Site criado por uma fã</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i> Voltar ao topo
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
